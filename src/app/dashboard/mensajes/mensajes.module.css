@@ -1,0 +1,46 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.messageCard {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.unread {
+  border-left: 4px solid var(--primary);
+  background: #f0fdf4;
+}
+
+.messageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.email {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--primary);
+  margin-top: 0.15rem;
+}
+
+.messageMeta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.messageBody {
+  color: var(--text-main);
+  line-height: 1.6;
+  white-space: pre-wrap;
+}

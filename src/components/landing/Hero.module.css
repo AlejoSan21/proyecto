@@ -1,0 +1,137 @@
+.hero {
+  padding: 6rem 0;
+  overflow: hidden;
+  position: relative;
+  background: radial-gradient(circle at top right, rgba(16, 185, 129, 0.05), transparent 40%),
+              radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.05), transparent 40%);
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+}
+
+.content {
+  flex: 1;
+  max-width: 600px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: rgba(16, 185, 129, 0.1);
+  color: var(--primary);
+  border-radius: 9999px;
+  font-weight: 500;
+  font-size: 0.875rem;
+  margin-bottom: 1.5rem;
+}
+
+.content h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+.content p {
+  font-size: 1.125rem;
+  margin-bottom: 2rem;
+  max-width: 90%;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.imageWrapper {
+  flex: 1;
+  position: relative;
+  animation-delay: 0.2s;
+}
+
+.mockup {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  aspect-ratio: 16/10;
+  transform: perspective(1000px) rotateY(-5deg) rotateX(5deg);
+  transition: transform 0.5s ease;
+}
+
+.mockup:hover {
+  transform: perspective(1000px) rotateY(0deg) rotateX(0deg);
+}
+
+.mockupHeader {
+  height: 2rem;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  padding: 0 1rem;
+  background: #f1f5f9;
+}
+
+.dots {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.dots span {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+  background: var(--border);
+}
+
+.dots span:nth-child(1) { background: #ef4444; }
+.dots span:nth-child(2) { background: #f59e0b; }
+.dots span:nth-child(3) { background: #10b981; }
+
+.mockupBody {
+  flex: 1;
+  display: flex;
+}
+
+.mockupSidebar {
+  width: 20%;
+  border-right: 1px solid var(--border);
+  background: #f8fafc;
+}
+
+.mockupMain {
+  flex: 1;
+  padding: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.mockupCard {
+  background: #f1f5f9;
+  border-radius: 0.5rem;
+  height: 4rem;
+}
+
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .content {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+  }
+  .content h1 {
+    font-size: 2.5rem;
+  }
+}
